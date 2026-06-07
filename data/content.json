@@ -1,0 +1,471 @@
+{
+  "_schema": "See .kiro/specs/modern-website-improvements/design.md for the JSON schema definition (draft-07)",
+  "bio": [
+    "My name is Xerco pronounced (Zer-co). I originally from Cameroon, and I moved to the U.S (Maryland) in 2018. I am a sophmore at MIT where I am studying Computer Science and Engineering. I am currently an intern at Amazon where I am part of the Forecasting team. Making games on Roblox is how I got into coding and the reason why I want to become a software engineer."
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["Python", "Lua", "HTML", "CSS", "Javascript", "Java", "Swift", "Swift UI"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "VS Code", "Docker", "AWS Lambda", "AWS API Gateway", "Blender", "Adobe Photoshop", "Adobe After Effects", "XCode"]
+    }
+  ],
+  "education": [
+    {
+      "school": "Massachusetts Institute of Technology",
+      "degree": "Bachelor of Science in Computer Science",
+      "year": "2029"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Jump Rope [SQUID GAME SEASON 3]",
+      "description": "A fully interactive remake of the Jump Rope challenge inspired by Squid Game Season 3, built in Roblox Studio. Features synchronized rope physics, elimination mechanics, and real-time multiplayer gameplay.",
+      "detailedDescription": "A fully interactive remake of the Jump Rope challenge inspired by Squid Game Season 3, built in Roblox Studio. Features synchronized rope physics, elimination mechanics, and real-time multiplayer gameplay.",
+      "thumbnail": "https://i.postimg.cc/FHb5hcZh/squid.png",
+      "thumbnailAlt": "Screenshot of Jump Rope Squid Game Season 3",
+      "technologies": ["Roblox Studio", "Lua", "Blender", "Adobe Photoshop"],
+      "links": [
+        { "label": "Play Game", "url": "https://www.roblox.com/games/109714103122635/Jump-Rope-SQUID-GAME-SEASON-3", "primary": true }
+      ]
+    },
+    {
+      "title": "The Floor is Lava",
+      "description": "Floor is lava game where the player has to avoid lava by climbing high up.",
+      "detailedDescription": "Floor is lava game where the player has to avoid lava by climbing high up. Built in Roblox Studio with custom mechanics and environments.",
+      "thumbnail": "https://i.postimg.cc/2jq5rcL2/lava.png",
+      "thumbnailAlt": "Screenshot of The Floor is Lava game",
+      "technologies": ["Roblox Studio", "Lua", "Blender", "Adobe Photoshop"],
+      "links": [
+        { "label": "Play Game", "url": "https://www.roblox.com/games/12492690437/The-Floor-Is-Lava", "primary": true }
+      ]
+    },
+    {
+      "title": "Rage Ball",
+      "description": "Rage Ball is a fast-paced arena game where players deflect a homing ball with swords to eliminate each other and be the last one standing.",
+      "detailedDescription": "Rage Ball is a fast-paced arena game where players deflect a homing ball with swords to eliminate each other and be the last one standing.",
+      "thumbnail": "https://i.postimg.cc/ht0DpNNy/rageball.png",
+      "thumbnailAlt": "Screenshot of Rage Ball game",
+      "technologies": ["Roblox Studio", "Lua", "Blender", "Adobe Photoshop"],
+      "links": [
+        { "label": "Play Game", "url": "https://www.roblox.com/games/15111490249/Rage-Ball", "primary": true }
+      ]
+    },
+    {
+      "title": "Sword Royale",
+      "description": "Battle royale styled game where players fight to be the last one standing.",
+      "detailedDescription": "Battle royale styled game where players fight to be the last one standing. Built in Roblox Studio with custom combat mechanics.",
+      "thumbnail": "https://i.postimg.cc/fTcDR6Ws/graphic-38.png",
+      "thumbnailAlt": "Screenshot of Sword Royale game",
+      "technologies": ["Roblox Studio", "Lua", "Blender", "Adobe Photoshop"],
+      "links": [
+        { "label": "Play Game", "url": "https://www.roblox.com/games/14157726560/Sword-Royale", "primary": true }
+      ]
+    },
+    {
+      "title": "Trade Protect RX",
+      "description": "Trade Protect RX is an app that streamlines the ordering and delivery of personal protective equipment through TradeProtectRx, LLC.",
+      "detailedDescription": "Trade Protect RX is an app that streamlines the ordering and delivery of personal protective equipment through TradeProtectRx, LLC. Built with Swift and SwiftUI with Firebase backend.",
+      "thumbnail": "https://i.postimg.cc/yNdHnxmx/trade.png",
+      "thumbnailAlt": "Screenshot of Trade Protect RX app",
+      "technologies": ["Xcode", "Swift", "SwiftUI", "Firebase"],
+      "links": [
+        { "label": "App Store", "url": "https://apps.apple.com/us/app/trade-protect-rx/id6639664911", "primary": true }
+      ]
+    },
+    {
+      "title": "Portfolio Website",
+      "description": "My portfolio website",
+      "detailedDescription": "My portfolio website which showcases projects, designs, and professional experience.",
+      "thumbnail": "https://i.postimg.cc/Prv6QNv4/Screenshot-2026-06-06-at-8-03-09-PM.png",
+      "thumbnailAlt": "Screenshot of Portfolio Website",
+      "technologies": ["Javascript", "HTML", "CSS"],
+      "links": [
+        { "label": "Visit Site", "url": "https://xerco.dev", "primary": true }
+      ]
+    }
+  ],
+  "designs": [
+    {
+      "title": "Graphic Design 1",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/bJcmrFNC/graphic-1.png",
+      "thumbnailAlt": "Graphic design 1",
+      "fullImage": "https://i.postimg.cc/bJcmrFNC/graphic-1.png",
+      "fullImageAlt": "Full view of graphic design 1",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 2",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/QCSm68kh/graphic-2.png",
+      "thumbnailAlt": "Graphic design 2",
+      "fullImage": "https://i.postimg.cc/QCSm68kh/graphic-2.png",
+      "fullImageAlt": "Full view of graphic design 2",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 3",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/52Xg3MH1/graphic-3.png",
+      "thumbnailAlt": "Graphic design 3",
+      "fullImage": "https://i.postimg.cc/52Xg3MH1/graphic-3.png",
+      "fullImageAlt": "Full view of graphic design 3",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 4",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/cC1M8qqQ/graphic-4.png",
+      "thumbnailAlt": "Graphic design 4",
+      "fullImage": "https://i.postimg.cc/cC1M8qqQ/graphic-4.png",
+      "fullImageAlt": "Full view of graphic design 4",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 5",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/zXBFz1S6/graphic-5.png",
+      "thumbnailAlt": "Graphic design 5",
+      "fullImage": "https://i.postimg.cc/zXBFz1S6/graphic-5.png",
+      "fullImageAlt": "Full view of graphic design 5",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 6",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/QdKg7kPG/graphic-6.png",
+      "thumbnailAlt": "Graphic design 6",
+      "fullImage": "https://i.postimg.cc/QdKg7kPG/graphic-6.png",
+      "fullImageAlt": "Full view of graphic design 6",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 7",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/LX2jrdsp/graphic-7.png",
+      "thumbnailAlt": "Graphic design 7",
+      "fullImage": "https://i.postimg.cc/LX2jrdsp/graphic-7.png",
+      "fullImageAlt": "Full view of graphic design 7",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 8",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/3Nbp4dF3/graphic-8.png",
+      "thumbnailAlt": "Graphic design 8",
+      "fullImage": "https://i.postimg.cc/3Nbp4dF3/graphic-8.png",
+      "fullImageAlt": "Full view of graphic design 8",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 9",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/8PJfXkbZ/graphic-9.png",
+      "thumbnailAlt": "Graphic design 9",
+      "fullImage": "https://i.postimg.cc/8PJfXkbZ/graphic-9.png",
+      "fullImageAlt": "Full view of graphic design 9",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 10",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/MGxcG7Jf/graphic-10.png",
+      "thumbnailAlt": "Graphic design 10",
+      "fullImage": "https://i.postimg.cc/MGxcG7Jf/graphic-10.png",
+      "fullImageAlt": "Full view of graphic design 10",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 11",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/9fpDwDWF/graphic-11.png",
+      "thumbnailAlt": "Graphic design 11",
+      "fullImage": "https://i.postimg.cc/9fpDwDWF/graphic-11.png",
+      "fullImageAlt": "Full view of graphic design 11",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 12",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/k4gBQ74v/graphic-12.png",
+      "thumbnailAlt": "Graphic design 12",
+      "fullImage": "https://i.postimg.cc/k4gBQ74v/graphic-12.png",
+      "fullImageAlt": "Full view of graphic design 12",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 13",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/T1Z1vmcc/graphic-13.png",
+      "thumbnailAlt": "Graphic design 13",
+      "fullImage": "https://i.postimg.cc/T1Z1vmcc/graphic-13.png",
+      "fullImageAlt": "Full view of graphic design 13",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 14",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/g2bjMVj0/graphic-14.png",
+      "thumbnailAlt": "Graphic design 14",
+      "fullImage": "https://i.postimg.cc/g2bjMVj0/graphic-14.png",
+      "fullImageAlt": "Full view of graphic design 14",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 15",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/ZqVqKXc4/graphic-15.png",
+      "thumbnailAlt": "Graphic design 15",
+      "fullImage": "https://i.postimg.cc/ZqVqKXc4/graphic-15.png",
+      "fullImageAlt": "Full view of graphic design 15",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 16",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/xCZTLHhx/graphic-16.png",
+      "thumbnailAlt": "Graphic design 16",
+      "fullImage": "https://i.postimg.cc/xCZTLHhx/graphic-16.png",
+      "fullImageAlt": "Full view of graphic design 16",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 17",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/hv74svqX/graphic-17.png",
+      "thumbnailAlt": "Graphic design 17",
+      "fullImage": "https://i.postimg.cc/hv74svqX/graphic-17.png",
+      "fullImageAlt": "Full view of graphic design 17",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 18",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/v815kvYb/graphic-18.png",
+      "thumbnailAlt": "Graphic design 18",
+      "fullImage": "https://i.postimg.cc/v815kvYb/graphic-18.png",
+      "fullImageAlt": "Full view of graphic design 18",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 19",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/MKVVKKfL/graphic-19.png",
+      "thumbnailAlt": "Graphic design 19",
+      "fullImage": "https://i.postimg.cc/MKVVKKfL/graphic-19.png",
+      "fullImageAlt": "Full view of graphic design 19",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 20",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/RZmf35cH/graphic-20.png",
+      "thumbnailAlt": "Graphic design 20",
+      "fullImage": "https://i.postimg.cc/RZmf35cH/graphic-20.png",
+      "fullImageAlt": "Full view of graphic design 20",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 21",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/rmDt68k8/graphic-21.png",
+      "thumbnailAlt": "Graphic design 21",
+      "fullImage": "https://i.postimg.cc/rmDt68k8/graphic-21.png",
+      "fullImageAlt": "Full view of graphic design 21",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 22",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/h477pPs8/graphic-22.png",
+      "thumbnailAlt": "Graphic design 22",
+      "fullImage": "https://i.postimg.cc/h477pPs8/graphic-22.png",
+      "fullImageAlt": "Full view of graphic design 22",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 23",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/CK1RDFdS/graphic-23.png",
+      "thumbnailAlt": "Graphic design 23",
+      "fullImage": "https://i.postimg.cc/CK1RDFdS/graphic-23.png",
+      "fullImageAlt": "Full view of graphic design 23",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 24",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/26L3c2Qq/graphic-24.png",
+      "thumbnailAlt": "Graphic design 24",
+      "fullImage": "https://i.postimg.cc/26L3c2Qq/graphic-24.png",
+      "fullImageAlt": "Full view of graphic design 24",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 25",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/L4fnjQ4Z/graphic-25.png",
+      "thumbnailAlt": "Graphic design 25",
+      "fullImage": "https://i.postimg.cc/L4fnjQ4Z/graphic-25.png",
+      "fullImageAlt": "Full view of graphic design 25",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 26",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/QxJCyBTF/graphic-26.png",
+      "thumbnailAlt": "Graphic design 26",
+      "fullImage": "https://i.postimg.cc/QxJCyBTF/graphic-26.png",
+      "fullImageAlt": "Full view of graphic design 26",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 27",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/x1j8D0vB/graphic-27.png",
+      "thumbnailAlt": "Graphic design 27",
+      "fullImage": "https://i.postimg.cc/x1j8D0vB/graphic-27.png",
+      "fullImageAlt": "Full view of graphic design 27",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 28",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/CKzK5m6R/graphic-28.png",
+      "thumbnailAlt": "Graphic design 28",
+      "fullImage": "https://i.postimg.cc/CKzK5m6R/graphic-28.png",
+      "fullImageAlt": "Full view of graphic design 28",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 29",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/1tF5c4S4/graphic-29.png",
+      "thumbnailAlt": "Graphic design 29",
+      "fullImage": "https://i.postimg.cc/1tF5c4S4/graphic-29.png",
+      "fullImageAlt": "Full view of graphic design 29",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 30",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/tRh4s1DF/graphic-30.png",
+      "thumbnailAlt": "Graphic design 30",
+      "fullImage": "https://i.postimg.cc/tRh4s1DF/graphic-30.png",
+      "fullImageAlt": "Full view of graphic design 30",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 31",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/dtwtrqxL/graphic-31.png",
+      "thumbnailAlt": "Graphic design 31",
+      "fullImage": "https://i.postimg.cc/dtwtrqxL/graphic-31.png",
+      "fullImageAlt": "Full view of graphic design 31",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 32",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/HkLYv6m2/graphic-32.png",
+      "thumbnailAlt": "Graphic design 32",
+      "fullImage": "https://i.postimg.cc/HkLYv6m2/graphic-32.png",
+      "fullImageAlt": "Full view of graphic design 32",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 33",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/13Y9kD5x/graphic-33.png",
+      "thumbnailAlt": "Graphic design 33",
+      "fullImage": "https://i.postimg.cc/13Y9kD5x/graphic-33.png",
+      "fullImageAlt": "Full view of graphic design 33",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 34",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/MGCzTxQh/graphic-34.png",
+      "thumbnailAlt": "Graphic design 34",
+      "fullImage": "https://i.postimg.cc/MGCzTxQh/graphic-34.png",
+      "fullImageAlt": "Full view of graphic design 34",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 35",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/yxBBmPn3/graphic-35.png",
+      "thumbnailAlt": "Graphic design 35",
+      "fullImage": "https://i.postimg.cc/yxBBmPn3/graphic-35.png",
+      "fullImageAlt": "Full view of graphic design 35",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 36",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/G3JbcWhF/graphic-36.png",
+      "thumbnailAlt": "Graphic design 36",
+      "fullImage": "https://i.postimg.cc/G3JbcWhF/graphic-36.png",
+      "fullImageAlt": "Full view of graphic design 36",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 37",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/K84bD4rv/graphic-37.png",
+      "thumbnailAlt": "Graphic design 37",
+      "fullImage": "https://i.postimg.cc/K84bD4rv/graphic-37.png",
+      "fullImageAlt": "Full view of graphic design 37",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 38",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/fTcDR6Ws/graphic-38.png",
+      "thumbnailAlt": "Graphic design 38",
+      "fullImage": "https://i.postimg.cc/fTcDR6Ws/graphic-38.png",
+      "fullImageAlt": "Full view of graphic design 38",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 39",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/W3cPVnBx/graphic-39.png",
+      "thumbnailAlt": "Graphic design 39",
+      "fullImage": "https://i.postimg.cc/W3cPVnBx/graphic-39.png",
+      "fullImageAlt": "Full view of graphic design 39",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 40",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/Hx01kMHV/graphic-40.png",
+      "thumbnailAlt": "Graphic design 40",
+      "fullImage": "https://i.postimg.cc/Hx01kMHV/graphic-40.png",
+      "fullImageAlt": "Full view of graphic design 40",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Squid Game Design",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/FHb5hcZh/squid.png",
+      "thumbnailAlt": "Squid Game themed graphic design",
+      "fullImage": "https://i.postimg.cc/FHb5hcZh/squid.png",
+      "fullImageAlt": "Full view of Squid Game themed design",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    },
+    {
+      "title": "Graphic Design 42",
+      "description": "Digital graphic design artwork.",
+      "thumbnail": "https://i.postimg.cc/6qYsdN84/graphics-42.png",
+      "thumbnailAlt": "Graphic design 42",
+      "fullImage": "https://i.postimg.cc/6qYsdN84/graphics-42.png",
+      "fullImageAlt": "Full view of graphic design 42",
+      "detailedDescription": "Digital graphic design artwork created with Adobe Photoshop."
+    }
+  ]
+}
